@@ -1,0 +1,92 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background: linear-gradient(#bfe6ff, #e8f7ff);
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Cards */
+.intro {
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 24px 32px;
+  background: #fff8e1;
+  border: 4px solid #b7793f;
+  border-radius: 20px;
+  line-height: 1.6;
+}
+.lesson { text-align: left; }
+h1, h2 { color: #12355b; }
+h1 span { color: #d9531e; }
+h1, .welcome { text-align: center; }
+.welcome { font-weight: bold; color: #2e7d5b; }
+
+/* Buttons */
+.start, button {
+  display: block;
+  width: fit-content;
+  margin: 20px auto;
+  padding: 12px 28px;
+  background: #d9531e;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+.start:hover, button:hover { background: #12355b; }
+
+/* Map */
+.map { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin: 40px; }
+.map a { background: #2e7d5b; color: white; padding: 30px; border-radius: 16px; text-decoration: none; }
+
+/* Quiz */
+.question {
+  background: white;
+  padding: 10px 20px;
+  margin: 15px 0;
+  border-left: 5px solid #b7793f;
+  border-radius: 10px;
+}
+.question label { display: block; padding: 8px; cursor: pointer; }
+.question label:hover { background: #e8f7ff; }
+#quizResult { text-align: center; font-weight: bold; }
+
+.map a.done { background: #b58a42; }
+
+/* Prompt Forest page */
+body.forest { background: linear-gradient(#173d2b, #2e7d5b); color: white; }
+.forest h1, .forest h2 { color: #ffe3a3; }
+.cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
+.card {
+  flex: 1 1 220px;
+  max-width: 320px;
+  background: #fff8e1;
+  color: #12355b;
+  padding: 16px;
+  border-top: 8px solid #b7793f;
+  border-radius: 12px;
+}
+.forest h3 { margin-top: 0; }
+.age { font-weight: bold; color: #a33c12; }
+.tip { max-width: 650px; margin: auto; }
+.after { border-top-color: #d9531e; }
+
+.quiz { max-width: 650px; margin: auto; text-align: left; }
+.question { color: #12355b; }
+
+/* Ethics Harbor page */
+body.harbor { background: linear-gradient(#e8f7ff, #7cc4e8); }
+.harbor details {
+  background: white;
+  margin: 12px 0;
+  padding: 14px 18px;
+  border-left: 8px solid #12355b;
+  border-radius: 30px 8px 30px 8px;
+}
+.harbor summary { font-weight: bold; color: #12355b; cursor: pointer; }

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Robot Village | CaptAIn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="intro lesson">
+    <h1>Robot Village</h1>
+    <p class="welcome">Fundamental AI Concepts</p>
+
+    <h2>What Is AI?</h2>
+    <p>Artificial Intelligence (AI) is computer technology designed to complete tasks that would normally require human thinking, like learning from data, identifying patterns, understanding language, making predictions, and solving problems.</p>
+
+    <h2>Machine Learning</h2>
+    <p>Machine learning is when computers spot patterns in examples and adjust internal settings to make predictions on new information instead of following step-by-step rules taught by a human. This allows them to make decisions based on the knowledge they’ve acquired on their own.</p>
+
+    <h2>Generative AI</h2>
+    <p>Chatbots generate text by predicting the most likely next piece of language based on massive amounts of text. However, you must note that these predictions can be wrong because predicting what sounds likely doesn’t mean it is true.</p>
+
+    <h2>Key Words</h2>
+    <ul>
+      <li><strong>Data:</strong> the raw information fed into the system, used as the baseline for the AI model.</li>
+      <li><strong>Training:</strong> the process of analyzing data to detect patterns, rules, and relationships.</li>
+      <li><strong>Model:</strong> the resulting product that makes predictions and generates text, applying its knowledge to new situations.</li>
+      <li><strong>Prompt:</strong> the question, instruction, or input data you share with the model to steer its output.</li>
+    </ul>
+
+    <h2>The Limits of AI</h2>
+    <p>AI spots statistical patterns across massive amounts of data, but it doesn’t truly understand, feel, or reason like a person.</p>
+
+        <h2>Quiz</h2>
+
+        <div class="question">
+        <p>1. How does machine learning learn?</p>
+        <label><input type="radio" name="q1" value="a"> A person writes every rule</label>
+        <label><input type="radio" name="q1" value="b"> It finds patterns in examples</label>
+        <label><input type="radio" name="q1" value="c"> It guesses randomly</label>
+        </div>
+
+        <div class="question">
+        <p>2. Why can a chatbot be wrong?</p>
+        <label><input type="radio" name="q2" value="a"> What sounds likely may not be true</label>
+        <label><input type="radio" name="q2" value="b"> It cannot use words</label>
+        <label><input type="radio" name="q2" value="c"> It only works offline</label>
+        </div>
+
+        <div class="question">
+        <p>3. What is a prompt?</p>
+        <label><input type="radio" name="q3" value="a"> The raw data</label>
+        <label><input type="radio" name="q3" value="b"> The finished model</label>
+        <label><input type="radio" name="q3" value="c"> The instruction you give the model</label>
+        </div>
+
+        <button onclick="checkQuiz({ q1: 'b', q2: 'a', q3: 'c' }, 1)">Check Answers</button>
+        <p id="quizResult"></p>
+
+        <a class="start" href="index.html">Back to Map</a>
+    </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

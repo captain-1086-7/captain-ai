@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prompt Forest | CaptAIn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<script src="script.js"></script>
+<body class="forest">
+  <h1>Prompt Forest</h1>
+  <p>Practical AI Tools and Techniques</p>
+
+  <h2>Explorer's Toolkit</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>ChatGPT</h3>
+      <p>Useful for brainstorming, studying, and organizing ideas.</p>
+      <p class="age">Ages 13+. Under 18 needs a parent's permission.</p>
+    </div>
+    <div class="card">
+      <h3>Google Gemini</h3>
+      <p>Efficient for research and summarizing.</p>
+      <p class="age">Ages 13+ for your own account (varies by country).</p>
+    </div>
+    <div class="card">
+      <h3>Claude</h3>
+      <p>Useful for software development and analyzing large texts.</p>
+      <p class="age">Ages 18+ only.</p>
+    </div>
+  </div>
+
+  <h2>Writing Good Prompts</h2>
+  <p class="tip">The best way to write good AI prompts is to be specific about what you want, share helpful context, and treat the first answer like a rough draft you can shape. Vague requests usually get vague answers, so including details makes a big difference.</p>
+
+  <h2>Before and After</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Before</h3>
+      <p>"Make me a study schedule."</p>
+    </div>
+    <div class="card after">
+      <h3>After</h3>
+      <p>"Make me a 4-day study plan for my history and math exams on Friday. Break each session into 25-minute focus blocks with 5-minute breaks, and prioritize practice problems over passive reading."</p>
+    </div>
+  </div>
+
+  <h2>Quiz</h2>
+
+  <div class="quiz">
+        <div class="question">
+            <p>1. Which tool is only for ages 18 and up?</p>
+            <label><input type="radio" name="q1" value="a"> ChatGPT</label>
+            <label><input type="radio" name="q1" value="b"> Google Gemini</label>
+            <label><input type="radio" name="q1" value="c"> Claude</label>
+        </div>
+
+        <div class="question">
+            <p>2. What makes a prompt better?</p>
+            <label><input type="radio" name="q2" value="a"> Keeping it vague</label>
+            <label><input type="radio" name="q2" value="b"> Adding details and context</label>
+            <label><input type="radio" name="q2" value="c"> Using only one word</label>
+        </div>
+
+        <div class="question">
+            <p>3. How should you treat the first answer?</p>
+            <label><input type="radio" name="q3" value="a"> As a rough draft to improve</label>
+            <label><input type="radio" name="q3" value="b"> As final work to copy</label>
+            <label><input type="radio" name="q3" value="c"> As always correct</label>
+        </div>
+    </div>
+
+  <button onclick="checkQuiz({ q1: 'c', q2: 'b', q3: 'a' }, 2)">Check Answers</button>
+  <p id="quizResult"></p>
+
+  <a class="start" href="index.html">Back to Map</a>
+</body>
+</html>

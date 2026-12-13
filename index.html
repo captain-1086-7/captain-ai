@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CaptAIn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="intro">
+        <h1>Capt<span>AI</span>n</h1>
+        <p class="welcome">Welcome, Explorer!</p>
+        <p>A treasure is hidden across this map, and the only way to reach it is to understand AI.</p>
+        <p>Visit Robot Village to learn how AI works, cross Prompt Forest to master useful tools, and sail into Ethics Harbor to use AI wisely.</p>
+        <p>Each challenge you pass earns a piece of the treasure. Collect all three to unlock the chest. Ready to set sail?</p>
+        <a class="start" href="basics.html">Set Sail</a>
+    </div>
+
+  <p id="progress">0 of 3 regions complete</p>
+
+    <div class="map">
+        <a id="village" href="basics.html">Robot Village</a>
+        <a id="forest" href="tools.html">Prompt Forest</a>
+        <a id="harbor" href="ethics.html">Ethics Harbor</a>
+    </div>
+
+  <p><a href="references.html">References</a></p>
+
+    <script>
+        let done = 0;
+        if (localStorage.getItem("level1") === "completed") {
+            document.getElementById("village").classList.add("done");
+            done++;
+        }
+        if (localStorage.getItem("level2") === "completed") {
+            document.getElementById("forest").classList.add("done");
+            done++;
+        }
+          if (localStorage.getItem("level3") === "completed") {
+            document.getElementById("harbor").classList.add("done");
+            done++;
+        }
+        document.getElementById("progress").textContent = done + " of 3 regions complete";
+    </script>
+</body>
+</html>

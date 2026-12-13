@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ethics Harbor | CaptAIn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="harbor">
+  <h1>Ethics Harbor</h1>
+  <p>Ethical AI Usage. Click each topic to open it.</p>
+
+  <div class="quiz">
+    <details>
+      <summary>Academic Honesty</summary>
+      <p>It is important to use AI responsibly by following your school’s rules and to reflect your own thinking rather than passing off AI-generated work as yours.</p>
+    </details>
+    <details>
+      <summary>Made-Up Facts</summary>
+      <p>AI models frequently generate hallucinations, which are confident-sounding statements, quotes, or citations that are completely fabricated. Because AI can predict plausible sounding words rather than verified facts, you must verify every detail before applying it.</p>
+    </details>
+    <details>
+      <summary>Bias</summary>
+      <p>AI bias happens when artificial intelligence produces unfair, skewed, or inaccurate results because of the data it learns from, how it's designed, or how people use it. AI bias mostly hurts groups of people that have been historically treated unfairly, though it can affect anyone who doesn’t fit the “typical” data the AI was built from.</p>
+    </details>
+    <details>
+      <summary>Privacy</summary>
+      <p>It is important to never disclose personal information, like IDs, security codes, and financial info to an AI chatbot.</p>
+    </details>
+    <details>
+      <summary>Copyright and Your Own Thinking</summary>
+      <p>Using AI to brainstorm, quiz you, or check grammar is very different from pasting its output in as your own work. Letting AI do your thinking doesn't just reduce your creativity to artificial ideas, it can also mean you may not be able to copyright what you make.</p>
+    </details>
+
+    <h2>Quiz</h2>
+
+    <div class="question">
+      <p>1. What should you do with a fact from AI?</p>
+      <label><input type="radio" name="q1" value="a"> Verify it</label>
+      <label><input type="radio" name="q1" value="b"> Copy it right away</label>
+      <label><input type="radio" name="q1" value="c"> Trust it if it sounds confident</label>
+    </div>
+
+    <div class="question">
+      <p>2. Which should you never type into a chatbot?</p>
+      <label><input type="radio" name="q2" value="a"> A science question</label>
+      <label><input type="radio" name="q2" value="b"> A request for a quiz</label>
+      <label><input type="radio" name="q2" value="c"> Your bank information</label>
+    </div>
+
+    <div class="question">
+      <p>3. Which is a responsible use of AI?</p>
+      <label><input type="radio" name="q3" value="a"> Turning in AI writing as yours</label>
+      <label><input type="radio" name="q3" value="b"> Having AI quiz you while you study</label>
+      <label><input type="radio" name="q3" value="c"> Ignoring class rules</label>
+    </div>
+  </div>
+
+  <button onclick="checkQuiz({ q1: 'a', q2: 'c', q3: 'b' }, 3)">Check Answers</button>
+  <p id="quizResult"></p>
+
+  <a class="start" href="index.html">Back to Map</a>
+  <script src="script.js"></script>
+</body>
+</html>
